@@ -5,20 +5,12 @@
   font-weight: weight;
   font-style: normal;
 }
-.butt-link{
-    color:white;
-    text-decoration: none;
+.crd-for-css{
+    background-color: green;
 }
-.container{
-    border: 1px solid;
+.scnd-crd-for-css{
+    background-color: black;
+}
+.trd-crd-for-css{
     background-color: white;
-    border-radius: 15px;
-    margin-top: 10%;
-     box-shadow: 
-    0 10px 30px rgba(0, 0, 0, 0.50),
-    0 4px 10px rgba(0, 0, 0, 0.25);
-  
-}
-body{
-    background-color: mediumpurple;
 }
